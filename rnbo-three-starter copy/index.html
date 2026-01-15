@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RNBO + Three.js Starter</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <div class="row">
+
+      </div>
+
+      <div class="row">
+        <label>Master</label>
+        <input id="master" type="range" min="0" max="1" step="0.001" value="0.8" />
+        <span id="masterVal" class="mono">0.800</span>
+      </div>
+
+      <div class="row">
+        <label>Macro</label>
+
+        <input id="macro" type="range" min="36" max="17000" step="1" value="432" />
+        <span id="macroVal" class="mono">432</span>
+      
+      </div>
+
+      <div class="hint">
+        WASD move · mouse drag orbit · Shift sprint · Space trigger<br/>
+        
+        <p id="click">Click to hear sound</p>
+      </div>
+    </div>
+
+    <canvas id="c"></canvas>
+    
+    <script src="/rnbo/rnbo.min.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
